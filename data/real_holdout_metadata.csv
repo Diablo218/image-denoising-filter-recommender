@@ -1,0 +1,16 @@
+﻿index,image_id,source_name,domain,description,width,height,mean_intensity,std_intensity,filepath
+1,real_camera,camera,Photo / Portrait,Cameraman classic grayscale benchmark,256,256,129.18,73.04,data/real_holdout/real_camera.png
+2,real_coins,coins,Photo / Objects,Greek coins with sharp metallic rims,256,256,96.73,54.09,data/real_holdout/real_coins.png
+3,real_astronaut,astronaut,Photo / Portrait,Astronaut portrait (converted to grayscale),256,256,115.52,74.49,data/real_holdout/real_astronaut.png
+4,real_cat,cat,Photo / Animal,Cat fur fine high-frequency texture,256,256,117.35,30.81,data/real_holdout/real_cat.png
+5,real_coffee,coffee,Photo / Still Life,Coffee cup with specular highlights,256,256,96.82,61.67,data/real_holdout/real_coffee.png
+6,real_moon,moon,Astronomy,Lunar surface craters & low-contrast terrain,256,256,112.17,13.33,data/real_holdout/real_moon.png
+7,real_page,page,Document,Scanned printed book page with uneven lighting,256,256,174.61,48.25,data/real_holdout/real_page.png
+8,real_text,text,Document,High-contrast small printed text,256,256,126.77,25.27,data/real_holdout/real_text.png
+9,real_brick,brick,Texture,Periodic brick wall texture,256,256,111.58,25.17,data/real_holdout/real_brick.png
+10,real_grass,grass,Texture,Natural grass stochastic texture,256,256,118.35,33.6,data/real_holdout/real_grass.png
+11,real_gravel,gravel,Texture,High-frequency gravel stones texture,256,256,126.67,36.23,data/real_holdout/real_gravel.png
+12,real_clock,clock,Photo / Objects,Motion-blurred clock face,256,256,145.82,22.58,data/real_holdout/real_clock.png
+13,real_rocket,rocket,Photo / Scene,Rocket launch with smoke & bright highlights,256,256,67.26,30.46,data/real_holdout/real_rocket.png
+14,real_hubble,hubble_deep_field,Astronomy,Hubble deep field point-like stars & galaxies,256,256,19.61,24.31,data/real_holdout/real_hubble.png
+15,real_cell,cell,Biomedical,Microscopy biological cell structure,256,256,67.97,26.0,data/real_holdout/real_cell.png

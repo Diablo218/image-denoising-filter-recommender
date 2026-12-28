@@ -1,0 +1,41 @@
+﻿image_id,index,filename,filepath,category_code,category_name,description,height,width,mean_intensity,std_intensity,edge_density
+clean_01,1,clean_01_geometric_01.png,data/clean/clean_01_geometric_01.png,geometric,Hình học & Biên sắc nét,"Đa giác, hình tròn và hình chữ nhật đa mức xám",256,256,99.12,81.63,0.0715
+clean_02,2,clean_02_geometric_02.png,data/clean/clean_02_geometric_02.png,geometric,Hình học & Biên sắc nét,Các vòng tròn đồng tâm (Target Rings) sắc nét,256,256,107.96,84.14,0.0885
+clean_03,3,clean_03_geometric_03.png,data/clean/clean_03_geometric_03.png,geometric,Hình học & Biên sắc nét,Bàn cờ (Checkerboard) đa độ phân giải không gian,256,256,135.62,84.94,0.1347
+clean_04,4,clean_04_geometric_04.png,data/clean/clean_04_geometric_04.png,geometric,Hình học & Biên sắc nét,Hình ngôi sao & các tia hướng tâm (Siemens Star),256,256,101.07,82.31,0.1459
+clean_05,5,clean_05_geometric_05.png,data/clean/clean_05_geometric_05.png,geometric,Hình học & Biên sắc nét,Dải bậc thang mức xám (Step Wedge) và khối vuông tương phản,256,256,127.29,74.24,0.0681
+clean_06,6,clean_06_geometric_06.png,data/clean/clean_06_geometric_06.png,geometric,Hình học & Biên sắc nét,Các khối lập phương 2.5D chiếu sáng ba mặt,256,256,68.44,56.98,0.0515
+clean_07,7,clean_07_geometric_07.png,data/clean/clean_07_geometric_07.png,geometric,Hình học & Biên sắc nét,Khung lưới hình học lồng nhau (Nested Frames),256,256,122.84,76.16,0.1575
+clean_08,8,clean_08_geometric_08.png,data/clean/clean_08_geometric_08.png,geometric,Hình học & Biên sắc nét,Tập hợp các đĩa tròn kích thước biến thiên (Multi-scale Disks),256,256,98.33,74.36,0.0994
+clean_09,9,clean_09_natural_01.png,data/clean/clean_09_natural_01.png,natural,Phong cảnh & Chuyển sắc,Phong cảnh dãy núi trùng điệp và mặt trời hoàng hôn,256,256,129.78,65.88,0.0325
+clean_10,10,clean_10_natural_02.png,data/clean/clean_10_natural_02.png,natural,Phong cảnh & Chuyển sắc,Mặt hồ phản chiếu ánh trăng và bầu trời đêm chuyển sắc,256,256,80.18,33.81,0.0178
+clean_11,11,clean_11_natural_03.png,data/clean/clean_11_natural_03.png,natural,Phong cảnh & Chuyển sắc,Đồi cát sa mạc với đường biên bóng đổ mượt,256,256,167.3,33.48,0.0073
+clean_12,12,clean_12_natural_04.png,data/clean/clean_12_natural_04.png,natural,Phong cảnh & Chuyển sắc,Cánh đồng đồi cỏ và hàng cây thông tiền cảnh,256,256,148.51,59.42,0.0385
+clean_13,13,clean_13_natural_05.png,data/clean/clean_13_natural_05.png,natural,Phong cảnh & Chuyển sắc,Quả cầu 3D chiếu sáng Phong (Lambertian + Specular Highlight),256,256,92.48,45.77,0.0222
+clean_14,14,clean_14_natural_06.png,data/clean/clean_14_natural_06.png,natural,Phong cảnh & Chuyển sắc,Kiến trúc tòa nhà đô thị nhìn trong sương sớm,256,256,145.15,53.23,0.2033
+clean_15,15,clean_15_natural_07.png,data/clean/clean_15_natural_07.png,natural,Phong cảnh & Chuyển sắc,Thung lũng sông uốn lượn nhìn từ trên cao,256,256,134.18,34.69,0.0281
+clean_16,16,clean_16_natural_08.png,data/clean/clean_16_natural_08.png,natural,Phong cảnh & Chuyển sắc,Bầu trời mây mềm kết hợp đảo đá ven biển,256,256,134.67,49.61,0.0201
+clean_17,17,clean_17_text_chart_01.png,data/clean/clean_17_text_chart_01.png,text_chart,Văn bản & Biểu đồ nét mảnh,Trang tài liệu văn bản kỹ thuật đa cỡ chữ,256,256,213.16,61.01,0.2629
+clean_18,18,clean_18_text_chart_02.png,data/clean/clean_18_text_chart_02.png,text_chart,Văn bản & Biểu đồ nét mảnh,Biểu đồ cột (Bar Chart) có lưới tọa độ mảnh,256,256,193.66,73.82,0.1254
+clean_19,19,clean_19_text_chart_03.png,data/clean/clean_19_text_chart_03.png,text_chart,Văn bản & Biểu đồ nét mảnh,Bản vẽ kỹ thuật CAD với đường tâm và kích thước,256,256,52.62,43.92,0.191
+clean_20,20,clean_20_text_chart_04.png,data/clean/clean_20_text_chart_04.png,text_chart,Văn bản & Biểu đồ nét mảnh,Mã vạch 1D và cấu trúc ma trận QR 2D tương phản cao,256,256,192.74,88.12,0.1288
+clean_21,21,clean_21_text_chart_05.png,data/clean/clean_21_text_chart_05.png,text_chart,Văn bản & Biểu đồ nét mảnh,Đồ thị đường (Line Plot) đa chuỗi tín hiệu,256,256,222.96,49.38,0.1602
+clean_22,22,clean_22_text_chart_06.png,data/clean/clean_22_text_chart_06.png,text_chart,Văn bản & Biểu đồ nét mảnh,Sơ đồ mạch in điện tử (PCB Traces & Pads),256,256,62.25,49.61,0.0887
+clean_23,23,clean_23_text_chart_07.png,data/clean/clean_23_text_chart_07.png,text_chart,Văn bản & Biểu đồ nét mảnh,Bảng kiểm tra thị lực & độ phân giải ký tự (Typography Chart),256,256,212.97,64.14,0.2094
+clean_24,24,clean_24_text_chart_08.png,data/clean/clean_24_text_chart_08.png,text_chart,Văn bản & Biểu đồ nét mảnh,Bảng dữ liệu ma trận & ký hiệu toán học,256,256,224.66,47.01,0.1433
+clean_25,25,clean_25_texture_01.png,data/clean/clean_25_texture_01.png,texture,Kết cấu & Hoa văn tuần hoàn,Sóng giao thoa hình sin 2 chiều (2D Sinusoidal Interference),256,256,127.51,47.23,0.9007
+clean_26,26,clean_26_texture_02.png,data/clean/clean_26_texture_02.png,texture,Kết cấu & Hoa văn tuần hoàn,Kết cấu tường gạch xếp lệch tầng (Brick Wall Texture),256,256,133.75,44.5,0.1906
+clean_27,27,clean_27_texture_03.png,data/clean/clean_27_texture_03.png,texture,Kết cấu & Hoa văn tuần hoàn,Kết cấu sợi dệt đan chéo (Woven Fabric Mesh),256,256,127.52,33.35,0.6707
+clean_28,28,clean_28_texture_04.png,data/clean/clean_28_texture_04.png,texture,Kết cấu & Hoa văn tuần hoàn,Vân gỗ tự nhiên đồng tâm lệch trục (Wood Grain Rings),256,256,134.71,48.09,0.7326
+clean_29,29,clean_29_texture_05.png,data/clean/clean_29_texture_05.png,texture,Kết cấu & Hoa văn tuần hoàn,Cấu trúc tổ ong lục giác đều (Hexagonal Honeycomb),256,256,114.94,56.52,0.4271
+clean_30,30,clean_30_texture_06.png,data/clean/clean_30_texture_06.png,texture,Kết cấu & Hoa văn tuần hoàn,Vân đá cẩm thạch biến thiên tần số (Marble Vein Pattern),256,256,140.21,52.82,0.3678
+clean_31,31,clean_31_texture_07.png,data/clean/clean_31_texture_07.png,texture,Kết cấu & Hoa văn tuần hoàn,Tập hợp các gói sóng Gabor đa hướng (Multi-orientation Gabor Patches),256,256,125.93,31.56,0.5151
+clean_32,32,clean_32_texture_08.png,data/clean/clean_32_texture_08.png,texture,Kết cấu & Hoa văn tuần hoàn,Cấu trúc tế bào Voronoi đa giác (Voronoi Cellular Texture),256,256,128.46,66.38,0.1382
+clean_33,33,clean_33_medical_bio_01.png,data/clean/clean_33_medical_bio_01.png,medical_bio,Y sinh & Vi cấu trúc,Mô hình cắt lớp sọ não Shepp-Logan Phantom chuẩn y khoa,256,256,69.2,64.48,0.0825
+clean_34,34,clean_34_medical_bio_02.png,data/clean/clean_34_medical_bio_02.png,medical_bio,Y sinh & Vi cấu trúc,Ảnh hiển vi tế bào hồng cầu lõm hai mặt (Red Blood Cells),256,256,173.99,59.92,0.067
+clean_35,35,clean_35_medical_bio_03.png,data/clean/clean_35_medical_bio_03.png,medical_bio,Y sinh & Vi cấu trúc,Ảnh đáy mắt và hệ thống mạch máu võng mạc (Retinal Fundus),256,256,76.87,51.79,0.0706
+clean_36,36,clean_36_medical_bio_04.png,data/clean/clean_36_medical_bio_04.png,medical_bio,Y sinh & Vi cấu trúc,Ảnh X-quang mô phỏng cấu trúc khớp xương (Bone Joint X-Ray),256,256,70.26,55.59,0.087
+clean_37,37,clean_37_medical_bio_05.png,data/clean/clean_37_medical_bio_05.png,medical_bio,Y sinh & Vi cấu trúc,Mô hình siêu âm nang dịch và vùng phản âm sáng (Ultrasound Phantom),256,256,118.01,36.37,0.0307
+clean_38,38,clean_38_medical_bio_06.png,data/clean/clean_38_medical_bio_06.png,medical_bio,Y sinh & Vi cấu trúc,Ảnh hiển vi huỳnh quang nhân tế bào (Fluorescence Nuclei),256,256,50.94,64.43,0.076
+clean_39,39,clean_39_medical_bio_07.png,data/clean/clean_39_medical_bio_07.png,medical_bio,Y sinh & Vi cấu trúc,Ảnh cắt lớp CT lồng ngực mô phỏng (Thoracic CT Phantom),256,256,58.49,62.61,0.0678
+clean_40,40,clean_40_medical_bio_08.png,data/clean/clean_40_medical_bio_08.png,medical_bio,Y sinh & Vi cấu trúc,Vi cấu trúc sợi cơ vân và màng bao (Striated Muscle Microstructure),256,256,115.41,48.5,0.7023

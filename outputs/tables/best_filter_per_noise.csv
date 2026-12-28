@@ -1,0 +1,7 @@
+﻿noise_id,noise_type,noise_name,noise_short,filter_type,filter_name,kernel_size,psnr_noisy_mean,ssim_noisy_mean,mse_filtered_mean,psnr_filtered_mean,psnr_filtered_std,ssim_filtered_mean,ssim_filtered_std,delta_psnr_mean,delta_ssim_mean,epi_filtered_mean,sharpness_ratio_mean,canny_f1_mean,time_ms_mean
+gauss_10,gaussian,Gaussian nhẹ (σ=10),Gaussian σ=10,bilateral,Lọc Song phương (Bilateral),5,28.189,0.5918,22.521,35.388,2.4784,0.9338,0.0233,7.2015,0.342,0.8651,0.8146,0.7522,0.2825
+gauss_25,gaussian,Gaussian trung bình (σ=25),Gaussian σ=25,bilateral,Lọc Song phương (Bilateral),7,20.6678,0.3228,69.33,30.1925,1.9489,0.8261,0.0551,9.5257,0.5034,0.687,2.3084,0.6541,0.5024
+gauss_50,gaussian,Gaussian nặng (σ=50),Gaussian σ=50,gaussian,Lọc Gaussian,7,15.3125,0.1892,401.7125,23.5908,3.5307,0.6636,0.0786,8.2785,0.4744,0.3242,0.5939,0.4359,0.021
+sp_002,salt_pepper,Salt & Pepper nhẹ (p=2%),S&P p=2%,median,Lọc Trung vị (Median),3,21.698,0.6235,83.2568,38.6872,9.8951,0.9738,0.0502,16.988,0.3503,0.8972,0.9129,0.8579,0.0208
+sp_005,salt_pepper,Salt & Pepper trung bình (p=5%),S&P p=5%,median,Lọc Trung vị (Median),3,17.7715,0.3746,94.5662,35.767,8.4687,0.9709,0.0499,17.9953,0.5963,0.8545,0.9682,0.8195,0.0215
+sp_015,salt_pepper,Salt & Pepper nặng (p=15%),S&P p=15%,median,Lọc Trung vị (Median),5,13.0072,0.1645,221.609,30.418,7.8291,0.9408,0.073,17.4108,0.7763,0.6794,1.0591,0.6874,0.1362

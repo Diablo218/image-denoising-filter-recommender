@@ -1,0 +1,182 @@
+{
+  "curated_benchmark": {
+    "n_images": 40,
+    "n_runs": 2880,
+    "recommender_accuracy_pct": 81.67,
+    "best_per_noise": [
+      {
+        "noise_id": "gauss_10",
+        "filter_type": "bilateral",
+        "kernel_size": 5,
+        "psnr_noisy_mean": 28.189,
+        "psnr_filtered_mean": 35.388,
+        "psnr_filtered_std": 2.4784,
+        "ssim_filtered_mean": 0.9338,
+        "epi_filtered_mean": 0.8651,
+        "sharpness_ratio_mean": 0.8146,
+        "canny_f1_mean": 0.7522,
+        "time_ms_mean": 0.2825
+      },
+      {
+        "noise_id": "gauss_25",
+        "filter_type": "bilateral",
+        "kernel_size": 7,
+        "psnr_noisy_mean": 20.6678,
+        "psnr_filtered_mean": 30.1925,
+        "psnr_filtered_std": 1.9489,
+        "ssim_filtered_mean": 0.8261,
+        "epi_filtered_mean": 0.687,
+        "sharpness_ratio_mean": 2.3084,
+        "canny_f1_mean": 0.6541,
+        "time_ms_mean": 0.5024
+      },
+      {
+        "noise_id": "gauss_50",
+        "filter_type": "gaussian",
+        "kernel_size": 7,
+        "psnr_noisy_mean": 15.3125,
+        "psnr_filtered_mean": 23.5908,
+        "psnr_filtered_std": 3.5307,
+        "ssim_filtered_mean": 0.6636,
+        "epi_filtered_mean": 0.3242,
+        "sharpness_ratio_mean": 0.5939,
+        "canny_f1_mean": 0.4359,
+        "time_ms_mean": 0.021
+      },
+      {
+        "noise_id": "sp_002",
+        "filter_type": "median",
+        "kernel_size": 3,
+        "psnr_noisy_mean": 21.698,
+        "psnr_filtered_mean": 38.6872,
+        "psnr_filtered_std": 9.8951,
+        "ssim_filtered_mean": 0.9738,
+        "epi_filtered_mean": 0.8972,
+        "sharpness_ratio_mean": 0.9129,
+        "canny_f1_mean": 0.8579,
+        "time_ms_mean": 0.0208
+      },
+      {
+        "noise_id": "sp_005",
+        "filter_type": "median",
+        "kernel_size": 3,
+        "psnr_noisy_mean": 17.7715,
+        "psnr_filtered_mean": 35.767,
+        "psnr_filtered_std": 8.4687,
+        "ssim_filtered_mean": 0.9709,
+        "epi_filtered_mean": 0.8545,
+        "sharpness_ratio_mean": 0.9682,
+        "canny_f1_mean": 0.8195,
+        "time_ms_mean": 0.0215
+      },
+      {
+        "noise_id": "sp_015",
+        "filter_type": "median",
+        "kernel_size": 5,
+        "psnr_noisy_mean": 13.0072,
+        "psnr_filtered_mean": 30.418,
+        "psnr_filtered_std": 7.8291,
+        "ssim_filtered_mean": 0.9408,
+        "epi_filtered_mean": 0.6794,
+        "sharpness_ratio_mean": 1.0591,
+        "canny_f1_mean": 0.6874,
+        "time_ms_mean": 0.1362
+      }
+    ]
+  },
+  "real_holdout_benchmark": {
+    "n_images": 15,
+    "n_runs": 1260,
+    "recommender_total_evals": 105,
+    "recommender_pure_noise_accuracy_pct": 77.78,
+    "recommender_all_7_configs_accuracy_pct": 80.95,
+    "mean_psnr_gap_to_oracle_db": 1.01,
+    "median_psnr_gap_to_oracle_db": 0.57,
+    "misclassified_count": 20,
+    "misclassified_breakdown": [
+      {
+        "true_noise_id": "gauss_50",
+        "detected_noise_type": "mixed",
+        "count": 14
+      },
+      {
+        "true_noise_id": "sp_002",
+        "detected_noise_type": "mixed",
+        "count": 2
+      },
+      {
+        "true_noise_id": "sp_005",
+        "detected_noise_type": "mixed",
+        "count": 2
+      },
+      {
+        "true_noise_id": "sp_015",
+        "detected_noise_type": "mixed",
+        "count": 2
+      }
+    ],
+    "top5_worst_oracle_gaps": [
+      {
+        "image_id": "real_clock",
+        "domain": "Photo / Objects",
+        "true_noise_id": "mixed_15_003",
+        "detected_noise_type": "mixed",
+        "recommended_cfg": "median_3x3",
+        "oracle_best_cfg": "median_7x7",
+        "psnr_filtered": 31.88,
+        "oracle_best_psnr": 37.1,
+        "psnr_gap_to_oracle": 5.22,
+        "canny_f1_filtered": 0.1491
+      },
+      {
+        "image_id": "real_cell",
+        "domain": "Biomedical",
+        "true_noise_id": "mixed_15_003",
+        "detected_noise_type": "mixed",
+        "recommended_cfg": "median_3x3",
+        "oracle_best_cfg": "median_7x7",
+        "psnr_filtered": 32.01,
+        "oracle_best_psnr": 36.82,
+        "psnr_gap_to_oracle": 4.81,
+        "canny_f1_filtered": 0.2067
+      },
+      {
+        "image_id": "real_clock",
+        "domain": "Photo / Objects",
+        "true_noise_id": "gauss_50",
+        "detected_noise_type": "mixed",
+        "recommended_cfg": "median_5x5",
+        "oracle_best_cfg": "mean_7x7",
+        "psnr_filtered": 25.97,
+        "oracle_best_psnr": 30.32,
+        "psnr_gap_to_oracle": 4.35,
+        "canny_f1_filtered": 0.0105
+      },
+      {
+        "image_id": "real_page",
+        "domain": "Document",
+        "true_noise_id": "sp_015",
+        "detected_noise_type": "salt_pepper",
+        "recommended_cfg": "median_5x5",
+        "oracle_best_cfg": "median_3x3",
+        "psnr_filtered": 19.46,
+        "oracle_best_psnr": 23.73,
+        "psnr_gap_to_oracle": 4.27,
+        "canny_f1_filtered": 0.4473
+      },
+      {
+        "image_id": "real_brick",
+        "domain": "Texture",
+        "true_noise_id": "sp_015",
+        "detected_noise_type": "salt_pepper",
+        "recommended_cfg": "median_5x5",
+        "oracle_best_cfg": "median_3x3",
+        "psnr_filtered": 24.56,
+        "oracle_best_psnr": 28.77,
+        "psnr_gap_to_oracle": 4.21,
+        "canny_f1_filtered": 0.5139
+      }
+    ]
+  },
+  "runtime_seconds": 23.74
+}
